@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS-VILLAIN AI",
+  "description": "Autonomous dual-persona Android AI agent platform with JARVIS and VILLAIN modes, task orchestration, policy gates, plugin manager, evolution center, and Termux/FastAPI backend scaffold.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

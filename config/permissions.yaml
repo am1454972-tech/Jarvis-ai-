@@ -1,0 +1,15 @@
+policy:
+  enforce_persona_isolation: true
+  require_https_only: true
+  auto_approve_low_risk: true
+  require_human_approval_levels:
+    - medium
+    - high
+    - critical
+  max_step_timeout_seconds: 60
+  max_retries: 2
+  forbidden_patterns:
+    - "rm -rf"
+    - "curl | sh"
+    - "chmod 777"
+    - "DROP TABLE"

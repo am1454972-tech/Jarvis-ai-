@@ -1,11 +1,31 @@
-<div align="center">
+# JARVIS-VILLAIN AI
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Autonomous dual-persona Android AI agent platform featuring **JARVIS Mode** (cyan tactical precision) and **VILLAIN Mode** (crimson strategic analytics), strict separation between persona and execution layers, Policy & Permission Gates, Room persistence, Android Keystore credential storage, Firebase AI Logic (zero embedded API keys), and a companion FastAPI + Termux backend scaffold.
 
-  <h1>Built with AI Studio</h2>
+## Architecture
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```
+PERSONA LAYER (JARVIS / VILLAIN)
+      ↓
+CONVERSATION CONTROLLER
+      ↓
+TASK PLANNER (Gemini Structured JSON)
+      ↓
+POLICY & PERMISSION GATE (Human-in-the-loop approvals)
+      ↓
+EXECUTION ORCHESTRATOR (State machine + Mutex + Retries)
+      ↓
+SCOPED TOOL REGISTRY (Allow-listed params)
+      ↓
+RESULT VERIFICATION → AUDIT LOG → PERSONA RESPONSE
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Quickstart (Termux)
 
-</div>
+```bash
+bash scripts/termux_setup.sh
+bash scripts/health_check.sh
+bash scripts/build_android.sh
+```
+
+See `SECURITY.md` for isolation invariants and secret-handling rules.

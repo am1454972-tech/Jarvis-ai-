@@ -1,0 +1,10 @@
+id: plg-termux-bridge
+name: Termux CLI Bridge
+version: 1.4.0
+entry_point: plugins/examples/termux_bridge.py
+risk_level: medium
+permissions:
+  - script:read
+  - git:status
+  - env:inspect
+health_endpoint: local

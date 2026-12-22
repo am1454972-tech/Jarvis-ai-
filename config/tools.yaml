@@ -1,0 +1,25 @@
+tools:
+  - name: system_diagnostics
+    risk_level: low
+    description: Inspect runtime memory, network connectivity, and active configuration.
+    allowed_params: ["scope"]
+  - name: policy_audit
+    risk_level: low
+    description: Verify persona isolation, HTTPS-only settings, and secret boundaries.
+    allowed_params: ["mode"]
+  - name: plugin_health_probe
+    risk_level: low
+    description: Check plugin manifest integrity and enabled state.
+    allowed_params: ["category"]
+  - name: git_branch_status
+    risk_level: medium
+    description: Inspect isolated evolution/* git branches and diff summaries.
+    allowed_params: ["target_branch"]
+  - name: json_spec_validator
+    risk_level: low
+    description: Validate structured JSON task payloads against injection signatures.
+    allowed_params: ["payload"]
+  - name: webhook_ping
+    risk_level: medium
+    description: Dispatch authenticated HTTPS health check to configured relay endpoints.
+    allowed_params: ["endpoint"]
